@@ -49,3 +49,5 @@ next-env.d.ts
 
 # Video is included in the handoff ZIP, outside source history.
 /docs/evidence/video/*.webm
+*.backup
+*.zip
