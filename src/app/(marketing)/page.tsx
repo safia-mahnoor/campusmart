@@ -47,8 +47,8 @@ export default async function Home() {
         </div>
         <div className="hero-art">
           <Image
-            src="/images/hero.png"
-            alt="Illustrated books, headphones and a little plant arranged for campus life"
+            src="/images/campusmart-cover.webp"
+            alt="Books, a backpack, laptop, headphones and stationery on a sunlit desk"
             fill
             sizes="(max-width:760px) 90vw,550px"
             priority

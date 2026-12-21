@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Suspense } from "react";
 import { ActiveNav, AuthStatus } from "./nav";
 import SearchBox from "./search-box";
@@ -14,9 +15,13 @@ export function Header({ search = true }: { search?: boolean }) {
       <header className="site-header">
         <div className="container header-main">
           <Link className="brand" href="/">
-            <span className="brand-mark" aria-hidden="true">
-              c<span>m</span>
-            </span>
+            <Image
+              className="brand-mark"
+              src="/images/campusmart-logo.webp"
+              alt=""
+              width={44}
+              height={44}
+            />
             campus<span>mart</span>
             <span className="brand-dot" aria-hidden="true">
               ●
@@ -59,6 +64,13 @@ export function Footer() {
       <div className="container footer-grid">
         <div>
           <Link className="brand" href="/">
+            <Image
+              className="brand-mark"
+              src="/images/campusmart-logo.webp"
+              alt=""
+              width={44}
+              height={44}
+            />
             campus<span>mart</span>
             <span className="brand-dot" aria-hidden="true">
               ●

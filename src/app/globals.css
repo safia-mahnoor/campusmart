@@ -129,22 +129,12 @@ p {
   color: #b77232;
 }
 .brand-mark {
-  width: 33px;
-  height: 33px;
-  background: #e9ede0;
-  border: 1px solid #cbd7c0;
-  border-radius: 11px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: block;
+  object-fit: contain;
   margin-right: 10px;
-  font-size: 20px;
-  letter-spacing: -5px;
-  padding-right: 5px;
-}
-.brand-mark span {
-  font-size: 14px;
-  transform: translateY(3px);
 }
 .header-actions {
   display: flex;
@@ -394,6 +384,9 @@ p {
   font-size: 8px;
   letter-spacing: 0.25em;
   color: #4a5d44;
+  background: #f8f7ee;
+  padding: 7px 10px;
+  border-radius: 4px;
 }
 .trust-strip {
   border-block: 1px solid var(--line);
