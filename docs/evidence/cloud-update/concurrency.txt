@@ -1,0 +1,21 @@
+[
+  {
+    "buyer": 1,
+    "status": 201,
+    "body": {
+      "orderId": "862002a1-9764-43f8-9a29-d86a5c57cf41",
+      "replayed": false
+    }
+  },
+  {
+    "buyer": 2,
+    "status": 409,
+    "body": {
+      "error": {
+        "code": "OUT_OF_STOCK",
+        "message": "Not enough stock remains. Please choose a smaller quantity or another item."
+      }
+    }
+  }
+]
+PASS: exactly one reservation; loser receives 409; retry returns the same order.

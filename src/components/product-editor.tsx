@@ -19,6 +19,7 @@ export async function ProductEditor({
     <div className="panel product-editor">
       <ActionForm
         action={saveProductAction}
+        prepareImages
         label={product ? "Save product" : "Create product"}
       >
         {product && <input type="hidden" name="id" value={product.id} />}

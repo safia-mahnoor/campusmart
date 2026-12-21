@@ -1,0 +1,8 @@
+PASS: preview checks actual files without upload
+PASS: preview does not change database URLs
+PASS: missing picture blocks apply during preflight
+PASS: failed preflight keeps other picture URLs unchanged
+PASS: actual migration runs against PostgreSQL with mocked cloud provider
+PASS: successful upload replaces stored URL
+PASS: local original file is preserved
+PASS: repeat migration skips already migrated image

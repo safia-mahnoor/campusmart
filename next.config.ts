@@ -1,12 +1,26 @@
 import type { NextConfig } from "next";
 import bundleAnalyzer from "@next/bundle-analyzer";
+import { getCloudinarySettings } from "./src/lib/cloudinary-settings.mjs";
+const cloud = getCloudinarySettings();
 const config: NextConfig = {
   cacheComponents: true,
   partialPrefetching: true,
   output: process.env.DOCKER_BUILD === "1" ? "standalone" : undefined,
   poweredByHeader: false,
   experimental: { serverActions: { bodySizeLimit: "26mb" } },
-  images: { formats: ["image/avif", "image/webp"], remotePatterns: [] },
+  images: {
+    formats: ["image/avif", "image/webp"],
+    remotePatterns: cloud
+      ? [
+          {
+            protocol: "https",
+            hostname: "res.cloudinary.com",
+            pathname: `/${cloud.cloud_name}/image/upload/**`,
+            search: "",
+          },
+        ]
+      : [],
+  },
   async redirects() {
     return [
       { source: "/shop/:id", destination: "/products/:id", permanent: true },

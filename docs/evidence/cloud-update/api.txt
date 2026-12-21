@@ -1,0 +1,16 @@
+PASS: health checks PostgreSQL
+PASS: search returns cursor-paginated data
+PASS: invalid filter is a consistent 400 error
+PASS: malformed cursor is rejected
+PASS: stock endpoint is fresh and never cached
+PASS: missing session is 401
+PASS: vendor cannot reserve as a buyer
+PASS: cross-site reservation is rejected
+PASS: buyer reservation saves server-side price
+PASS: another buyer receives a real HTTP 404 for that order
+PASS: unauthenticated account redirects with next
+PASS: legacy product URL is a permanent redirect
+PASS: revalidation rejects invalid secret
+PASS: approved secret revalidates a public tag
+PASS: help article is generated and accessible
+ALL INTEGRATION CHECKS PASSED

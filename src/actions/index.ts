@@ -18,7 +18,7 @@ import {
   safeNext,
 } from "@/lib/validation";
 import { reserveProduct, changeOrderStatus } from "@/lib/reservations";
-import { saveImages } from "@/lib/storage";
+import { saveImages, cleanupImages } from "@/lib/storage";
 import { AppError, type ActionState, type Role } from "@/lib/types";
 function formValues(form: FormData) {
   return Object.fromEntries(
@@ -222,28 +222,33 @@ export async function saveProductAction(
         .filter((v): v is File => v instanceof File && v.size > 0),
     );
     const id = data.id ?? randomUUID();
-    await db.transaction(async (tx) => {
-      if (data.id)
-        await tx.execute(
-          sql`UPDATE products SET title=${data.title},description=${data.description},category_id=${data.categoryId}::uuid,price_cents=${cents(data.price)},stock=${data.stock},status=${data.status},updated_at=now() WHERE id=${id}::uuid AND vendor_id=${vendor.id}::uuid AND deleted_at IS NULL`,
-        );
-      else
-        await tx.execute(
-          sql`INSERT INTO products(id,vendor_id,category_id,title,description,price_cents,stock,status) VALUES(${id}::uuid,${vendor.id}::uuid,${data.categoryId}::uuid,${data.title},${data.description},${cents(data.price)},${data.stock},${data.status})`,
-        );
-      if (uploads.length) {
-        await tx.execute(
-          sql`DELETE FROM product_images WHERE product_id=${id}::uuid`,
-        );
-        for (const [i, image] of uploads.entries())
+    try {
+      await db.transaction(async (tx) => {
+        if (data.id)
           await tx.execute(
-            sql`INSERT INTO product_images(product_id,url,position) VALUES(${id}::uuid,${image.url},${i})`,
+            sql`UPDATE products SET title=${data.title},description=${data.description},category_id=${data.categoryId}::uuid,price_cents=${cents(data.price)},stock=${data.stock},status=${data.status},updated_at=now() WHERE id=${id}::uuid AND vendor_id=${vendor.id}::uuid AND deleted_at IS NULL`,
           );
-      } else if (!data.id)
-        await tx.execute(
-          sql`INSERT INTO product_images(product_id,url,position) VALUES(${id}::uuid,'/images/notebook.png',0)`,
-        );
-    });
+        else
+          await tx.execute(
+            sql`INSERT INTO products(id,vendor_id,category_id,title,description,price_cents,stock,status) VALUES(${id}::uuid,${vendor.id}::uuid,${data.categoryId}::uuid,${data.title},${data.description},${cents(data.price)},${data.stock},${data.status})`,
+          );
+        if (uploads.length) {
+          await tx.execute(
+            sql`DELETE FROM product_images WHERE product_id=${id}::uuid`,
+          );
+          for (const [i, image] of uploads.entries())
+            await tx.execute(
+              sql`INSERT INTO product_images(product_id,url,position) VALUES(${id}::uuid,${image.url},${i})`,
+            );
+        } else if (!data.id)
+          await tx.execute(
+            sql`INSERT INTO product_images(product_id,url,position) VALUES(${id}::uuid,'/images/notebook.png',0)`,
+          );
+      });
+    } catch (error) {
+      await cleanupImages(uploads);
+      throw error;
+    }
     invalidate(id, vendor.slug, data.publishNow || !data.id);
     target = "/vendor/products";
   } catch (error) {

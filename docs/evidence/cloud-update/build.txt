@@ -1,0 +1,121 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> campusmart@1.0.0 build
+> next build --webpack
+
+▲ Next.js 16.5.3 (webpack)
+- Environments: .env.local
+✓ Running next.config.ts took 217ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  · serverActions
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 11.7s
+  Running TypeScript ...
+  Finished TypeScript in 3.9s ...
+  Collecting page data using 8 workers ...
+  Generating static pages using 8 workers (0/106) ...
+{"level":"warn","event":"slow_query","durationMs":120.5}
+{"level":"warn","event":"slow_query","durationMs":121.42}
+{"level":"warn","event":"slow_query","durationMs":103.07}
+{"level":"warn","event":"slow_query","durationMs":110.62}
+{"level":"warn","event":"slow_query","durationMs":163.74}
+{"level":"warn","event":"slow_query","durationMs":124.61}
+{"level":"warn","event":"slow_query","durationMs":146.95}
+{"level":"warn","event":"slow_query","durationMs":177.94}
+{"level":"warn","event":"slow_query","durationMs":149.54}
+{"level":"warn","event":"slow_query","durationMs":184.62}
+{"level":"warn","event":"slow_query","durationMs":182.15}
+{"level":"warn","event":"slow_query","durationMs":112.84}
+{"level":"warn","event":"slow_query","durationMs":160.73}
+{"level":"warn","event":"slow_query","durationMs":168.67}
+{"level":"warn","event":"slow_query","durationMs":169.05}
+{"level":"warn","event":"slow_query","durationMs":210.99}
+{"level":"warn","event":"slow_query","durationMs":215.23}
+{"level":"warn","event":"slow_query","durationMs":284.8}
+{"level":"warn","event":"slow_query","durationMs":287.35}
+{"level":"warn","event":"slow_query","durationMs":119.58}
+{"level":"warn","event":"slow_query","durationMs":139.77}
+{"level":"warn","event":"slow_query","durationMs":152.91}
+{"level":"warn","event":"slow_query","durationMs":154.49}
+{"level":"warn","event":"slow_query","durationMs":256.18}
+{"level":"warn","event":"slow_query","durationMs":261.24}
+{"level":"warn","event":"slow_query","durationMs":195.09}
+{"level":"warn","event":"slow_query","durationMs":160.79}
+{"level":"warn","event":"slow_query","durationMs":262.13}
+{"level":"warn","event":"slow_query","durationMs":291.87}
+{"level":"warn","event":"slow_query","durationMs":184.07}
+{"level":"warn","event":"slow_query","durationMs":161.47}
+{"level":"warn","event":"slow_query","durationMs":342.35}
+{"level":"warn","event":"slow_query","durationMs":110.67}
+{"level":"warn","event":"slow_query","durationMs":131.39}
+{"level":"warn","event":"slow_query","durationMs":122.23}
+{"level":"warn","event":"slow_query","durationMs":116.07}
+  Generating static pages using 8 workers (26/106) 
+  Generating static pages using 8 workers (52/106) 
+  Generating static pages using 8 workers (79/106) 
+✓ Generating static pages using 8 workers (106/106) in 3.9s
+  Finalizing page optimization ...
+  Collecting build traces ...
+
+Route (app)                                           Revalidate  Expire
+┌ ○ /                                                         1m      1h
+├ ○ /_not-found
+├ ◐ /account
+├ ◐ /account/orders
+├   /account/orders/[orderId]
+│ └ ◐ /account/orders/[orderId]
+├ ◐ /account/wishlist
+├ ◐ /admin
+├ ◐ /admin/reports
+├ ◐ /admin/vendors
+├ ƒ /api/health
+├ ƒ /api/orders/reserve
+├ ƒ /api/products
+├ ƒ /api/products/[id]/stock
+├ ƒ /api/revalidate
+├ ƒ /api/session
+├   /categories/[...path]
+│ ├ ◐ /categories/[...path]
+│ ├ ○ /categories/books                                       1m      1h
+│ ├ ○ /categories/fashion                                     1m      1h
+│ └ ○ [+4 more paths]
+├   /help/[[...slug]]
+│ ├ ◐ /help/[[...slug]]
+│ ├ ○ /help
+│ ├ ○ /help/buying
+│ └ ○ [+4 more paths]
+├ ◐ /login
+├ ○ /order-not-found
+├ ◐ /products
+├   /products/[id]
+│ ├ ◐ /products/[id]
+│ ├ ◐ /products/00000004-0000-4000-8000-000000000001          1m      1h
+│ ├ ◐ /products/00000004-0000-4000-8000-000000000002          1m      1h
+│ └ ◐ [+10 more paths]
+├ ◐ /register
+├ ○ /robots.txt
+├ ○ /sitemap.xml                                              1h      1d
+├ ƒ /uploads/[filename]
+├ ◐ /vendor/dashboard
+├ ◐ /vendor/orders
+├ ◐ /vendor/products
+├   /vendor/products/[id]/edit
+│ └ ◐ /vendor/products/[id]/edit
+├ ◐ /vendor/products/new
+├ ○ /vendors                                                  1m      1h
+└   /vendors/[slug]
+  ├ ◐ /vendors/[slug]
+  ├ ○ /vendors/campus-book-nook                               1m      1h
+  ├ ○ /vendors/student-shop-12                                1m      1h
+  └ ○ [+48 more paths]
+
+
+ƒ Proxy (Middleware)
+
+○  (Static)             prerendered as static content
+◐  (Partial Prerender)  prerendered as static HTML with dynamic server-streamed content
+ƒ  (Dynamic)            server-rendered on demand
+

@@ -7,13 +7,34 @@ export function ActionForm({
   children,
   label = "Save",
   className = "stack",
+  prepareImages = false,
 }: {
   action: (state: ActionState, form: FormData) => Promise<ActionState>;
   children: React.ReactNode;
   label?: string;
   className?: string;
+  prepareImages?: boolean;
 }) {
-  const [state, formAction, pending] = useActionState(action, initialState);
+  const [state, formAction, pending] = useActionState(
+    async (previous: ActionState, form: FormData) => {
+      if (prepareImages) {
+        try {
+          const { prepareImageForm } = await import("@/lib/prepare-image-form");
+          await prepareImageForm(form);
+        } catch (error) {
+          return {
+            ok: false,
+            message:
+              error instanceof Error
+                ? error.message
+                : "The pictures could not be prepared.",
+          };
+        }
+      }
+      return action(previous, form);
+    },
+    initialState,
+  );
   return (
     <form action={formAction} className={className}>
       {children}
@@ -36,7 +57,7 @@ export function UploadInput() {
       Product images{" "}
       <span className="muted">
         Up to five JPG, PNG or WebP files; 5 MB each. New uploads replace the
-        current gallery.
+        current gallery. Pictures are resized automatically before uploading.
       </span>
       <input
         type="file"
