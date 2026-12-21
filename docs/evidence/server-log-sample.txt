@@ -1,0 +1,14 @@
+{"level":"info","event":"request","method":"GET","path":"/api/health","status":200,"durationMs":10.13}
+{"level":"info","event":"request","method":"GET","path":"/api/health","status":200,"durationMs":7.58}
+{"level":"warn","event":"slow_query","durationMs":154.92}
+{"level":"info","event":"request","method":"GET","path":"/api/products","status":200,"durationMs":195.88}
+{"level":"info","event":"request","method":"GET","path":"/api/products","status":200,"durationMs":17.29}
+{"level":"info","event":"request","method":"GET","path":"/api/products","status":400,"durationMs":1.31}
+{"level":"info","event":"request","method":"GET","path":"/api/products","status":400,"durationMs":0.49}
+{"level":"info","event":"request","method":"GET","path":"/api/products/acaca269-2f9e-4ba0-bd9b-0b3bd888aba4/stock","status":200,"durationMs":2.07}
+{"level":"info","event":"request","method":"POST","path":"/api/orders/reserve","status":401,"durationMs":0.77}
+{"level":"info","event":"request","method":"POST","path":"/api/orders/reserve","status":403,"durationMs":9.42}
+{"level":"info","event":"request","method":"POST","path":"/api/orders/reserve","status":403,"durationMs":0.57}
+{"level":"info","event":"request","method":"POST","path":"/api/orders/reserve","status":201,"durationMs":13.05}
+{"level":"info","event":"request","method":"POST","path":"/api/revalidate","status":401,"durationMs":0.27}
+{"level":"info","event":"request","method":"POST","path":"/api/revalidate","status":200,"durationMs":1.18}

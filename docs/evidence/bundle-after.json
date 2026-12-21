@@ -1,0 +1,157 @@
+{
+  "label": "after",
+  "measuredAt": "2026-12-21T06:20:11.991Z",
+  "method": "Client-reference manifest: sum of emitted chunks per client boundary; shared chunks count in each boundary, so do not sum rows",
+  "modules": [
+    {
+      "name": "app/(shop)/products/_components/filter-toggle.tsx",
+      "rawBytes": 26992,
+      "gzipBytes": 10597,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/8437-f247c3c76d03ac75.js",
+        "static/chunks/app/(shop)/products/page-26811b485156af78.js"
+      ]
+    },
+    {
+      "name": "components/nav.tsx",
+      "rawBytes": 10994,
+      "gzipBytes": 4738,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/app/(private)/layout-250761c1aa4c7f68.js"
+      ]
+    },
+    {
+      "name": "components/search-box.tsx",
+      "rawBytes": 10994,
+      "gzipBytes": 4738,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/app/(private)/layout-250761c1aa4c7f68.js"
+      ]
+    },
+    {
+      "name": "app/(shop)/products/error.tsx",
+      "rawBytes": 8542,
+      "gzipBytes": 3763,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/app/(shop)/products/error-88489aad29df617e.js"
+      ]
+    },
+    {
+      "name": "app/(marketing)/error.tsx",
+      "rawBytes": 8540,
+      "gzipBytes": 3762,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/app/(marketing)/error-cb6bfa50c033c509.js"
+      ]
+    },
+    {
+      "name": "app/(auth)/error.tsx",
+      "rawBytes": 8542,
+      "gzipBytes": 3762,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/app/(auth)/error-0b0033b34e82306d.js"
+      ]
+    },
+    {
+      "name": "app/error.tsx",
+      "rawBytes": 8542,
+      "gzipBytes": 3761,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/app/error-d9ada909d9ae7cf8.js"
+      ]
+    },
+    {
+      "name": "app/(shop)/error.tsx",
+      "rawBytes": 8540,
+      "gzipBytes": 3761,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/app/(shop)/error-d530bc5598c3a0f7.js"
+      ]
+    },
+    {
+      "name": "app/(private)/error.tsx",
+      "rawBytes": 8542,
+      "gzipBytes": 3759,
+      "chunks": [
+        "static/chunks/8500-9c4c5e05eb282513.js",
+        "static/chunks/app/(private)/error-c80f927bd1a2c210.js"
+      ]
+    },
+    {
+      "name": "app/global-error.tsx",
+      "rawBytes": 686,
+      "gzipBytes": 451,
+      "chunks": [
+        "static/chunks/app/global-error-35398c93397692b8.js"
+      ]
+    },
+    {
+      "name": "components/auth-form.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "app/(marketing)/help/error.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "app/(shop)/categories/error.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "app/(shop)/vendors/error.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "components/forms.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "components/image-gallery.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "components/stock-badge.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "app/(private)/account/error.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "app/(private)/admin/error.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    },
+    {
+      "name": "app/(private)/vendor/error.tsx",
+      "rawBytes": 0,
+      "gzipBytes": 0,
+      "chunks": []
+    }
+  ]
+}

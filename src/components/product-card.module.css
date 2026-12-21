@@ -1,0 +1,97 @@
+.card {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 32px #153b2b12;
+}
+.picture {
+  display: block;
+  position: relative;
+  aspect-ratio: 1.2;
+  background: #f0f0e9;
+  overflow: hidden;
+}
+.picture img {
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+.card:hover .picture img {
+  transform: scale(1.035);
+}
+.stock {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  background: #fffdf2;
+  padding: 5px 9px;
+  font-size: 10px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+.arrow {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: #fff;
+  border-radius: 50%;
+  height: 30px;
+  width: 30px;
+  display: grid;
+  place-items: center;
+}
+.info {
+  padding: 17px;
+}
+.category {
+  font-size: 10px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: #61705e;
+}
+.info h2 {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 8px 0;
+  min-height: 42px;
+}
+.meta {
+  font-size: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 9px;
+  color: #637065;
+}
+.meta a {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  max-width: 70%;
+}
+.meta span {
+  color: #805927;
+  white-space: nowrap;
+}
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #efefe9;
+  gap: 8px;
+}
+.bottom strong {
+  font-size: 16px;
+}
+.bottom span {
+  font-size: 9px;
+  color: #6c756b;
+}

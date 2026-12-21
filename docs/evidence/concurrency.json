@@ -1,0 +1,12 @@
+{
+  "test": "last-unit concurrency and idempotent retry",
+  "statuses": [
+    201,
+    409
+  ],
+  "remainingStock": 0,
+  "ordersCreated": 1,
+  "retryStatus": 200,
+  "passed": true,
+  "measuredAt": "2026-12-21T06:40:06.981Z"
+}

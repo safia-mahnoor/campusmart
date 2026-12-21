@@ -1,0 +1,29 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> campusmart@1.0.0 verify
+> npm run lint && npm run typecheck && npm test
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> campusmart@1.0.0 lint
+> eslint
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> campusmart@1.0.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> campusmart@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.2 /workspace/scratch/bff47f403daf/campusmart
+
+
+ Test Files  1 passed (1)
+      Tests  27 passed (27)
+   Start at  11:39:52
+   Duration  696ms (import 78%, tests 12%, transform 6%, worker 3%)
+

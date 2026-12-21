@@ -1,0 +1,66 @@
+{
+  "passed": 15,
+  "checks": [
+    {
+      "name": "health checks PostgreSQL",
+      "passed": true
+    },
+    {
+      "name": "search returns cursor-paginated data",
+      "passed": true
+    },
+    {
+      "name": "invalid filter is a consistent 400 error",
+      "passed": true
+    },
+    {
+      "name": "malformed cursor is rejected",
+      "passed": true
+    },
+    {
+      "name": "stock endpoint is fresh and never cached",
+      "passed": true
+    },
+    {
+      "name": "missing session is 401",
+      "passed": true
+    },
+    {
+      "name": "vendor cannot reserve as a buyer",
+      "passed": true
+    },
+    {
+      "name": "cross-site reservation is rejected",
+      "passed": true
+    },
+    {
+      "name": "buyer reservation saves server-side price",
+      "passed": true
+    },
+    {
+      "name": "another buyer receives a real HTTP 404 for that order",
+      "passed": true
+    },
+    {
+      "name": "unauthenticated account redirects with next",
+      "passed": true
+    },
+    {
+      "name": "legacy product URL is a permanent redirect",
+      "passed": true
+    },
+    {
+      "name": "revalidation rejects invalid secret",
+      "passed": true
+    },
+    {
+      "name": "approved secret revalidates a public tag",
+      "passed": true
+    },
+    {
+      "name": "help article is generated and accessible",
+      "passed": true
+    }
+  ],
+  "measuredAt": "2026-12-21T06:40:06.723Z"
+}

@@ -1,0 +1,14 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> campusmart@1.0.0 test:e2e
+> playwright test
+
+
+Running 2 tests using 1 worker
+
+(node:4277) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/e2e/marketplace.spec.ts:65:1 › visitor browses, registers, returns to product, reserves and views own order (4.5s)
+  ✓  2 tests/e2e/vendor.spec.ts:30:1 › vendor uploads an image, creates a product and immediately publishes a changed price (4.5s)
+
+  2 passed (10.3s)

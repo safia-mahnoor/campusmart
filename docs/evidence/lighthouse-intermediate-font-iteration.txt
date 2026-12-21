@@ -1,0 +1,3 @@
+{"page":"home","url":"http://127.0.0.1:3000/","performance":77,"seo":100,"accessibility":96,"lcpMs":3386.718,"cls":0}
+{"page":"product","url":"http://127.0.0.1:3000/products/00000004-0000-4000-8000-000000000002","performance":93,"seo":100,"accessibility":100,"lcpMs":918.671,"cls":0.05661500314441847}
+{"page":"catalogue","url":"http://127.0.0.1:3000/products","performance":96,"seo":100,"accessibility":100,"lcpMs":2266.4951,"cls":0.05674822974969486}

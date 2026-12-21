@@ -1,0 +1,75 @@
+{
+  "info": {
+    "name": "CampusMart API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "productId",
+      "value": "00000004-0000-4000-8000-000000000002"
+    },
+    {
+      "key": "revalidateSecret",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/health",
+        "header": []
+      }
+    },
+    {
+      "name": "Search products",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products?q=calculus",
+        "header": []
+      }
+    },
+    {
+      "name": "Live stock",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products/{{productId}}/stock",
+        "header": []
+      }
+    },
+    {
+      "name": "Invalid range returns 400",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/products?min=100&max=1",
+        "header": []
+      }
+    },
+    {
+      "name": "Revalidate product tags",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/revalidate",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "x-revalidate-secret",
+            "value": "{{revalidateSecret}}"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"tag\": \"products\"}"
+        }
+      }
+    }
+  ]
+}
